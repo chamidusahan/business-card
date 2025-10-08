@@ -1,0 +1,36 @@
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.img{
+    width: 150px;
+}
+
+.card{
+    border-bottom: #d9cefe 6px solid;
+    background: #ddebf8;
+    color: #2b2839;
+    margin-left: auto;
+    margin-right: auto;
+    width: 400px;
+    justify-content: space-around;
+    padding : 20px;
+    display: flex;
+    border-radius: 20px;
+    
+}
+
+.card:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+.border-blue{
+    border: 1px dotted blue;
+}
+
+p ,h4{
+    text-align: center;
+}
